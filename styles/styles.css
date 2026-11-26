@@ -245,3 +245,24 @@ h3 {
   transform: translateY(-2px);
   box-shadow: 1px 1px 30px rgba(255, 5, 146, 1);
 }
+
+/* Galeria */
+/* Garante que todas as miniaturas tenham o mesmo tamanho */
+.object-fit-cover {
+    aspect-ratio: 1 / 1; /* Quadrado (ajuste para 4/3, 16/9, etc. se preferir) */
+    object-fit: cover;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    cursor: pointer;
+}
+
+.object-fit-cover:hover {
+    transform: scale(1.05);
+    opacity: 0.85;
+}
+
+/* Ajuste para dispositivos móveis */
+@media (max-width: 768px) {
+    .object-fit-cover {
+        aspect-ratio: 4 / 3; /* Retangular no mobile para caber mais */
+    }
+}
